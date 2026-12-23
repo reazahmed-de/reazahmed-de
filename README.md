@@ -15,7 +15,7 @@ Before AI, I spent about two years in marketing, with pitch decks, leads and CRM
 
 <p align="center">
   <a href="https://www.linkedin.com/in/reazahmed-de"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/twin-dark.svg"><img src="assets/twin-light.svg" width="61%" alt="01, AI Twin. A line portrait of Reaz in black, and the AI twin in blue. Private, shown on request."></picture></a>
-  <a href="https://www.linkedin.com/in/reazahmed-de"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/creators-dark.svg"><img src="assets/creators-light.svg" width="37.5%" alt="02, Creator Partnership. Private, shown on request."></picture></a>
+  <a href="https://www.linkedin.com/in/reazahmed-de"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/partners-dark.svg"><img src="assets/partners-light.svg" width="37.5%" alt="02, Creator Partnership. Private, shown on request."></picture></a>
 </p>
 
 **AI Twin: videos of me, without me.** Give it a topic. It writes the script, speaks with my voice, shows my face and edits the video. No camera, no studio, no editing.
@@ -31,7 +31,7 @@ Before AI, I spent about two years in marketing, with pitch decks, leads and CRM
 <br>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/reazahmed-de"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agency-dark.svg"><img src="assets/agency-light.svg" width="37.5%" alt="04, AI Automation Agency. An automation: a new message comes in, AI reads it and decides, then replies, books the call and sends the invoice. Private, shown on request."></picture></a>
+  <a href="https://www.linkedin.com/in/reazahmed-de"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/automation-dark.svg"><img src="assets/automation-light.svg" width="37.5%" alt="04, AI Automation Agency. An automation: a new message comes in, AI reads it and decides, then replies, books the call and sends the invoice. Private, shown on request."></picture></a>
   <a href="https://github.com/reazahmed-de/Aura-PC-Assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/aura-dark.webp"><img src="assets/aura-light.webp" width="61%" alt="05, Aura. Public, free for Windows."></picture></a>
 </p>
 
