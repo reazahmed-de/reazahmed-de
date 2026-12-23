@@ -41,6 +41,12 @@ Before AI, I spent about two years in marketing, with pitch decks, leads and CRM
 
 <br>
 
+<a href="https://www.linkedin.com/in/reazahmed-de"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/friday-dark.webp"><img src="assets/friday-light.webp" width="100%" alt="06, Friday. The assistant's window with example data: a glowing globe, today's plan, tasks and activity. Asked to tell Emma about a delay, Friday answers: The reply is ready. Shall I send it? Work in progress."></picture></a>
+
+**Friday: my assistant for travel days and lazy days.** I talk, Friday does the work: mails, calendar, reminders, files, even the PC itself. Before anything gets sent, it asks me first. I'm building it right now, so this one is still learning.
+
+<br>
+
 ### Why the rest is private
 
 Would you publish the machine that finds your clients? Me neither. And there are more of them than you see here.
