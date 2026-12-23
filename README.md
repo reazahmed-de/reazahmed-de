@@ -15,12 +15,12 @@ Before AI, I spent about two years in marketing, with pitch decks, leads and CRM
 
 <p align="center">
   <a href="https://www.linkedin.com/in/reazahmed-de"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/twin-dark.svg"><img src="assets/twin-light.svg" width="61%" alt="01, AI Twin. A line portrait of Reaz in black, and the AI twin in blue. Private, shown on request."></picture></a>
-  <a href="https://www.linkedin.com/in/reazahmed-de"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/partners-dark.svg"><img src="assets/partners-light.svg" width="37.5%" alt="02, Creator Partnership. Private, shown on request."></picture></a>
+  <a href="https://www.linkedin.com/in/reazahmed-de"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/instagram-dark.svg"><img src="assets/instagram-light.svg" width="37.5%" alt="02, Creator Partnership. An Instagram profile on a phone, and four steps: creator found, pitch sent, service built, sold. Private, shown on request."></picture></a>
 </p>
 
 **AI Twin: videos of me, without me.** Give it a topic. It writes the script, speaks with my voice, shows my face and edits the video. No camera, no studio, no editing.
 
-**Creator Partnership: from stranger to business partner.** It finds the right creators on Instagram, scores them, writes the pitch and the follow-ups, then creates the digital product they can sell.
+**Creator Partnership: from stranger to business partner.** It finds the right creators on Instagram, pitches them and follows up. Then it builds the digital service and sells it through them, all automated. It saves me 8 hours a day.
 
 <br>
 
