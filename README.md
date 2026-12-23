@@ -1,88 +1,47 @@
-👋 **Hi, I’m Reaz**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Reaz Ahmed. AI systems, by private view. Germany.">
+</picture>
 
-I’m a **working-student-level marketer** with a strong interest in how **systems, tools, and structure** make everyday work easier.
+<br>
 
-Most of my projects focus on things that often get ignored:
+**I always had ideas. What I didn't have was code. Then AI came along, and now I build the things I used to only write down.**
 
-- learning from campaigns instead of just reporting them  
-- spotting where users get confused before they see value  
-- staying organized, reliable, and easy to work with in real teams  
+I come from marketing: pitch decks, leads, CRM, and about two years of client work. Today I live in Germany and study for an MSc in International Entrepreneurship, Digitalization and Sustainability at Neu-Ulm University.
 
-I like building **simple frameworks and tools** (mostly in Notion) that help people think more clearly, communicate better, and avoid repeating the same mistakes.
+I look for work that eats up someone's week and build a system that does it from the first step to the last. I describe the problem, AI writes the code, and I test it until I trust it. I decide what each system may do, spend and send.
 
-Right now, I’m studying in Germany and gradually moving deeper into  
-**product marketing, marketing operations, and customer experience** —  
-especially where marketing meets systems and processes.
+<br>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/reazahmed-de"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sites-dark.svg"><img src="assets/sites-light.svg" width="37.5%" alt="02, Client Websites. Private, shown on request."></picture></a>
+</p>
 
-📦 **This GitHub is where I share:**
+**AI Twin** turns a topic into a finished short video with my face and my voice.
 
-- small, practical projects  
-- internal-style tools  
-- experiments I actually use myself  
+**Client Websites** finds clients, builds each one a website, pitches it and delivers it. It saves me about 90% of the time.
 
-If something here looks useful or sparks a question, that’s already a win 🙂
+<br>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/reazahmed-de"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/creators-dark.svg"><img src="assets/creators-light.svg" width="37.5%" alt="03, Creator Partnership. Private, shown on request."></picture></a>
+  <a href="https://www.linkedin.com/in/reazahmed-de"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agency-dark.svg"><img src="assets/agency-light.svg" width="61%" alt="04, AI Automation Agency. Private, shown on request."></picture></a>
+</p>
 
-🧩 **Current interests**
+**Creator Partnership** finds Instagram creators, pitches them, makes digital products with them and sells those through them.
 
-Product marketing • customer journeys • marketing operations •  
-CRM & CX tools • clear documentation
+**AI Automation Agency** is an agency where AI systems do the daily work and I make the decisions.
 
----
+<br>
 
-📍 **Based in**
+<a href="https://github.com/reazahmed-de/Aura-PC-Assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/aura-dark.svg"><img src="assets/aura-light.svg" width="100%" alt="05, Aura. On public view, free for Windows."></picture></a>
 
-Germany 🇩🇪  
-*(learning Deutsch step by step)*
+**[Aura](https://github.com/reazahmed-de/Aura-PC-Assistant)** finds what slows a Windows PC, fixes it safely and can undo every change. This one is open to everybody.
 
----
+<br>
 
-🔗 **Elsewhere**
+### Why the rest is private
 
-- **Portfolio & case studies** → *(coming soon)*  
-- **LinkedIn** → *(updating soon)*
+They're business ideas, and I like to know who's looking. There are more than these four.
 
-
-## 🌐 Say "Hello":
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/reazahmed-de) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:reazahmed.de@gmail.com) 
-
-# 💻 Tech Stack:
-![Azure](https://img.shields.io/badge/Azure-%230072C6.svg?style=flat&logo=microsoftazure&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=flat&logo=google-cloud&logoColor=white)
-![PowerPoint](https://img.shields.io/badge/PowerPoint-%23B7472A.svg?style=flat&logo=microsoftpowerpoint&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-%23217346.svg?style=flat&logo=microsoftexcel&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=canva&logoColor=white)
-![HubSpot](https://img.shields.io/badge/HubSpot-%23FF7A59.svg?style=flat&logo=hubspot&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-%230052CC.svg?style=flat&logo=trello&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat&logo=notion&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-%23EA4B71.svg?style=flat&logo=n8n&logoColor=white)
-![Gamma](https://img.shields.io/badge/Gamma%20AI-%23000000.svg?style=flat&logo=gamma&logoColor=white)
-![Lovable](https://img.shields.io/badge/Lovable%20AI-%23FF69B4.svg?style=flat)
-![Zapier](https://img.shields.io/badge/Zapier-%23FF4A00.svg?style=flat&logo=zapier&logoColor=white)
-
-# 🗂️ Personal Projects:
-
-1. **Campaign Learning System** → [View project](https://www.notion.so/Campaign-Post-Mortem-Template-2fa062ec5f2d80498506d9ffc7de6224?source=copy_link)
-
-   A lightweight post-campaign review system designed to capture assumptions, outcomes, missed signals, and clear lessons for future campaigns.
-
-2. **First-Time User Journey Map** → [View project](https://www.notion.so/From-Website-to-First-Value-2fa062ec5f2d8068b463f917edf1b96c?source=copy_link)
-
-   A focused journey map that tracks a first-time user from website visit to first value, highlighting confusion points, friction, and guidance gaps.
-
-3. **Working Student Execution Framework** → [View project](https://www.notion.so/Working-Student-Survival-OS-2fa062ec5f2d808f9914f5b74eec629a)
-
-   A lightweight personal framework to manage tasks, questions, feedback, and learning as a working student in team environments.
-
-### ✍️ Small note
-
-These projects are kept **simple on purpose**.  
-They reflect how I like to learn, work, and improve over time.
-
----
-[![](https://visitcount.itsvg.in/api?id=reazahmed-de&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+If you know one of them, [message me on LinkedIn](https://www.linkedin.com/in/reazahmed-de) and tell me which. I'll send you the link. :)
